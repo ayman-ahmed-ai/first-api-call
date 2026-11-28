@@ -1,0 +1,12 @@
+
+Decimal is our everyday number system, based on ten digits (0–9). It works well for humans because we have ten fingers.
+
+Binary is a system based on only two digits: 0 and 1.
+
+Computers use binary because they are built from electronic switches. A switch can either be "off" (0) or "on" (1). By using only two states, computer hardware becomes much more reliable and easier to build. While binary looks complex to us because the strings of numbers are very long, it is the simplest and most efficient language for a computer’s electrical circuits to process. Essentially, binary is the "native language" of hardware.
+
+Model:         gemini-3.1-flash-lite
+Input tokens:  46
+Output tokens: 138
+Total tokens:  184
+Estimated cost: $0.000218

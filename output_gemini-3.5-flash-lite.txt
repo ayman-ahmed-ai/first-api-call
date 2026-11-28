@@ -1,0 +1,14 @@
+
+Decimal is the number system we use every day. It is base-10, meaning it uses ten digits (0 through 9).
+
+Binary is base-2, using only two digits: 0 and 1.
+
+Computers use binary because they are built from billions of tiny electronic switches called transistors. These switches only have two natural states: "off" (0) or "on" (1).
+
+Think of a light switch. It's either completely off or completely on. By stringing millions of these 0s and 1s together, computers can represent complex information like text, images, and games. Binary is just the most reliable way for electronic hardware to process data!
+
+Model:         gemini-3.5-flash-lite
+Input tokens:  46
+Output tokens: 147
+Total tokens:  193
+Estimated cost: $0.000381
